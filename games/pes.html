@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PES (eFootball) - MASTER STORE</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/game-page.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Security Post -->
+    <div class="security-post" id="securityPost">
+        <div class="security-content">
+            <div class="security-icon">🔒</div>
+            <h3>ضمان الأمان</h3>
+            <p>بوست الضمان لأول تعامل - نضمن لك الحصول على طلبك أو استرداد أموالك</p>
+            <a href="https://www.facebook.com/share/p/1CpqNnTe8L/" class="facebook-link" target="_blank">📘 رابط فيسبوك للضمان</a>
+            <button class="close-security" onclick="closeSecurityPost()">×</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="game-header">
+        <div class="container">
+            <nav class="game-nav">
+                <a href="../index.html" class="back-btn">← العودة للرئيسية</a>
+                <img src="../images/logo.png" alt="MASTER STORE Logo" class="nav-logo">
+            </nav>
+            
+            <div class="game-hero">
+                <div class="game-image-container">
+                    <img src="../images/pes.jpg" alt="PES eFootball" class="hero-game-img">
+                    <div class="game-badge">🟡</div>
+                </div>
+                <div class="game-details">
+                    <h1 class="game-title glitch" data-text="PES eFootball">PES eFootball</h1>
+                    <p class="game-description">كوينز اللعبة - أفضل لعبة كرة قدم واقعية</p>
+                    <div class="game-features">
+                        <span class="feature">⚡ شحن فوري</span>
+                        <span class="feature">🔒 آمن ومضمون</span>
+                        <span class="feature">💎 أفضل الأسعار</span>
+                        <span class="feature">🟡 كوينز ذهبية</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="game-content">
+        <div class="container">
+            <section class="packages-section">
+                <h2 class="section-title">📦 باقات PES (eFootball)</h2>
+                <p class="section-subtitle">اختر الباقة المناسبة لك واحصل على كوينز اللعبة</p>
+                
+                <div class="packages-grid">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">130🟡</div>
+                        </div>
+                        <div class="package-price">70ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '130🟡', '70ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">300🟡</div>
+                        </div>
+                        <div class="package-price">155ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '300🟡', '155ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">550🟡</div>
+                        </div>
+                        <div class="package-price">245ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '550🟡', '245ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card popular">
+                        <div class="popular-badge">الأكثر شعبية</div>
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">750🟡</div>
+                        </div>
+                        <div class="package-price">350ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '750🟡', '350ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">1040🟡</div>
+                        </div>
+                        <div class="package-price">450ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '1040🟡', '450ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">2130🟡</div>
+                        </div>
+                        <div class="package-price">880ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '2130🟡', '880ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">3250🟡</div>
+                        </div>
+                        <div class="package-price">1350ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '3250🟡', '1350ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card best-value">
+                        <div class="value-badge">أفضل قيمة</div>
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">5700🟡</div>
+                        </div>
+                        <div class="package-price">2200ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '5700🟡', '2200ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🟡</div>
+                            <div class="package-amount">12800🟡</div>
+                        </div>
+                        <div class="package-price">4350ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PES (eFootball)', '12800🟡', '4350ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How to Buy Section -->
+            <section class="how-to-buy">
+                <h3 class="section-title">📋 كيفية الشراء</h3>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>اختر الباقة</h4>
+                            <p>اختر باقة الكوينز المناسبة لك من الباقات المتاحة</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>اضغط شراء</h4>
+                            <p>اضغط على زر "شراء" وسيتم توجيهك لواتساب</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>أرسل البيانات</h4>
+                            <p>أرسل بيانات حسابك في PES وتفاصيل الطلب</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>استلم الكوينز</h4>
+                            <p>استلم كوينز PES خلال دقائق معدودة</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../images/logo.png" alt="MASTER STORE Logo" class="footer-logo">
+                    <h3 class="footer-title">MASTER STORE</h3>
+                    <p class="footer-desc">متجرك الموثوق لشحن جميع الألعاب والتطبيقات</p>
+                </div>
+
+                <div class="whatsapp-section">
+                    <h4 class="whatsapp-title">💬 جروبات واتساب للعرض والشحن</h4>
+                    <div class="whatsapp-groups">
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 1</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 2</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 3</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="copyright">© 2024 MASTER STORE - جميع الحقوق محفوظة</p>
+                    <p class="service-info">متجرك الموثوق | شحن فوري | خدمة 24/7</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

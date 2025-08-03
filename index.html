@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASTER STORE - شحن الألعاب والتطبيقات</title>
+    <link rel="stylesheet" href="css/enhanced-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <meta name="description" content="MASTER STORE - متجرك الموثوق لشحن جميع الألعاب والتطبيقات بأفضل الأسعار وأسرع الخدمات">
+    <meta name="keywords" content="شحن ألعاب, PUBG, Free Fire, FC Mobile, TikTok, شحن فوري, أفضل الأسعار">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <img src="images/logo.png" alt="MASTER STORE" class="loading-logo-img">
+            </div>
+            <div class="loading-title">MASTER STORE</div>
+            <div class="loading-spinner"></div>
+            <div class="loading-text">جاري التحميل...</div>
+        </div>
+    </div>
+
+    <!-- Improved Security Post -->
+    <div class="security-post" id="securityPost">
+        <div class="security-content">
+            <div class="security-icon">🔒</div>
+            <h3>ضمان الأمان</h3>
+            <p>بوست الضمان لأول تعامل - نضمن لك الحصول على طلبك أو استرداد أموالك</p>
+            <a href="https://www.facebook.com/share/p/1CpqNnTe8L/" class="facebook-link" target="_blank">📘 رابط فيسبوك للضمان</a>
+            <button class="close-security" onclick="closeSecurityPost()" aria-label="إغلاق">×</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="MASTER STORE Logo" class="logo" id="siteLogo">
+                <h1 class="main-title glitch" data-text="MASTER STORE">MASTER STORE</h1>
+            </div>
+            <p class="subtitle">🎮 شحن الألعاب والتطبيقات بأفضل الأسعار 🎮</p>
+            <div class="features">
+                <span class="feature-badge">⚡ سريع وآمن</span>
+                <span class="feature-badge">💎 أفضل الأسعار</span>
+                <span class="feature-badge">🔥 خدمة 24/7</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link active" data-section="home">الرئيسية</a></li>
+                <li><a href="#games" class="nav-link" data-section="games">الألعاب</a></li>
+                <li><a href="#security" class="nav-link" data-section="security">الضمان</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">التواصل</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" id="home">
+        <div class="container">
+            <!-- Games Section -->
+            <section class="games-section" id="games">
+                <h2 class="section-title">🎮 اختر لعبتك المفضلة 🎮</h2>
+                <p class="section-subtitle">شحن سريع وآمن لجميع الألعاب والتطبيقات مع ضمان الجودة والسرعة</p>
+                
+                <div class="games-grid" id="gamesGrid">
+                    <!-- FC Mobile -->
+                    <div class="game-card fade-in-up" onclick="goToGame('fc-mobile')" data-game="fc-mobile">
+                        <div class="game-image">
+                            <img src="images/fc-mobile.jpg" alt="FC Mobile" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">🎮</div>
+                            <h3 class="game-title">FC Mobile</h3>
+                            <p class="game-desc">شحن بـ ID</p>
+                            <div class="price-range">من 35ج إلى 5350ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات FC Mobile">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- FC Points -->
+                    <div class="game-card fade-in-up" onclick="goToGame('fc-points')" data-game="fc-points">
+                        <div class="game-image">
+                            <img src="images/fc-points.jpg" alt="FC Points" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">💚</div>
+                            <h3 class="game-title">FC بوينت</h3>
+                            <p class="game-desc">الأخضر</p>
+                            <div class="price-range">من 35ج إلى 5490ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات FC Points">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- PES -->
+                    <div class="game-card fade-in-up" onclick="goToGame('pes')" data-game="pes">
+                        <div class="game-image">
+                            <img src="images/pes.jpg" alt="PES eFootball" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">🟡</div>
+                            <h3 class="game-title">PES (eFootball)</h3>
+                            <p class="game-desc">كوينز اللعبة</p>
+                            <div class="price-range">من 70ج إلى 4350ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات PES">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- PUBG Mobile -->
+                    <div class="game-card fade-in-up" onclick="goToGame('pubg')" data-game="pubg">
+                        <div class="game-image">
+                            <img src="images/pubg.jpg" alt="PUBG Mobile" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">☝🏻</div>
+                            <h3 class="game-title">PUBG موبايل</h3>
+                            <p class="game-desc">شدة + عروض خاصة</p>
+                            <div class="price-range">من 60ج إلى 8100ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات PUBG">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- TikTok -->
+                    <div class="game-card fade-in-up" onclick="goToGame('tiktok')" data-game="tiktok">
+                        <div class="game-image">
+                            <img src="images/tiktok.jpg" alt="TikTok" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">🎬</div>
+                            <h3 class="game-title">TikTok</h3>
+                            <p class="game-desc">كوينز التطبيق</p>
+                            <div class="price-range">من 55ج إلى 28850ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات TikTok">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- Free Fire -->
+                    <div class="game-card fade-in-up" onclick="goToGame('free-fire')" data-game="free-fire">
+                        <div class="game-image">
+                            <img src="images/free-fire.jpg" alt="Free Fire" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">✨</div>
+                            <h3 class="game-title">Free Fire</h3>
+                            <p class="game-desc">ماس + عضويات</p>
+                            <div class="price-range">من 40ج إلى 4400ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات Free Fire">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- Free Fire ID -->
+                    <div class="game-card fade-in-up" onclick="goToGame('free-fire-id')" data-game="free-fire-id">
+                        <div class="game-image">
+                            <img src="images/free-fire-id.jpg" alt="Free Fire ID" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">📦</div>
+                            <h3 class="game-title">Free Fire ID</h3>
+                            <p class="game-desc">شحن بالـ ID</p>
+                            <div class="price-range">من 60ج إلى 4400ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات Free Fire ID">عرض الباقات</button>
+                        </div>
+                    </div>
+
+                    <!-- Roblox -->
+                    <div class="game-card fade-in-up" onclick="goToGame('roblox')" data-game="roblox">
+                        <div class="game-image">
+                            <img src="images/roblox.jpg" alt="Roblox" class="game-img" loading="lazy">
+                            <div class="game-overlay">
+                                <span class="play-icon">▶</span>
+                            </div>
+                        </div>
+                        <div class="game-info">
+                            <div class="game-icon">🧱</div>
+                            <h3 class="game-title">روبلكس</h3>
+                            <p class="game-desc">روبوكس العملة</p>
+                            <div class="price-range">من 55ج إلى 4900ج</div>
+                            <button class="view-packages-btn" aria-label="عرض باقات Roblox">عرض الباقات</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="stats-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number" data-target="15000">0</div>
+                        <div class="stat-label">عميل سعيد</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⚡</div>
+                        <div class="stat-number" data-target="50000">0</div>
+                        <div class="stat-label">معاملة مكتملة</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🎮</div>
+                        <div class="stat-number" data-target="8">0</div>
+                        <div class="stat-label">لعبة متاحة</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number" data-target="99">0</div>
+                        <div class="stat-label">% نسبة الرضا</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Security Section -->
+            <section class="security-section" id="security">
+                <div class="security-card">
+                    <h3 class="security-title">🔒 ضمان الأمان</h3>
+                    <p class="security-text">بوست الضمان لأول تعامل - نضمن لك الحصول على طلبك أو استرداد أموالك كاملة</p>
+                    <a href="https://www.facebook.com/share/p/1CpqNnTe8L/" class="facebook-link" target="_blank">📘 رابط فيسبوك للضمان</a>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="cta-section">
+                <div class="cta-card">
+                    <h3 class="cta-title">🚀 ابدأ الشحن الآن!</h3>
+                    <p class="cta-text">اختر لعبتك المفضلة واحصل على أفضل الباقات بأسعار لا تقاوم مع ضمان الجودة والسرعة</p>
+                    <div class="cta-features">
+                        <span class="cta-feature">✅ شحن فوري</span>
+                        <span class="cta-feature">🔒 آمن ومضمون</span>
+                        <span class="cta-feature">💎 أفضل الأسعار</span>
+                        <span class="cta-feature">🎯 دقة عالية</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="images/logo.png" alt="MASTER STORE Logo" class="footer-logo">
+                    <h3 class="footer-title">MASTER STORE</h3>
+                    <p class="footer-desc">متجرك الموثوق لشحن جميع الألعاب والتطبيقات بأفضل الأسعار وأسرع الخدمات</p>
+                </div>
+
+                <div class="whatsapp-section">
+                    <h4 class="whatsapp-title">💬 جروبات واتساب للعرض والشحن</h4>
+                    <div class="whatsapp-groups">
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 1</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 2</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 3</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-features">
+                <div class="footer-feature">
+                    <div class="feature-icon">⚡</div>
+                    <h5 class="feature-title">سرعة في التنفيذ</h5>
+                    <p class="feature-text">شحن فوري خلال دقائق معدودة</p>
+                </div>
+                <div class="footer-feature">
+                    <div class="feature-icon">🔒</div>
+                    <h5 class="feature-title">أمان مضمون</h5>
+                    <p class="feature-text">حماية كاملة لبياناتك ومعاملاتك</p>
+                </div>
+                <div class="footer-feature">
+                    <div class="feature-icon">💎</div>
+                    <h5 class="feature-title">أفضل الأسعار</h5>
+                    <p class="feature-text">أسعار تنافسية لا تقاوم في السوق</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 MASTER STORE - جميع الحقوق محفوظة</p>
+                <p class="service-info">متجرك الموثوق | شحن فوري | خدمة 24/7 | ضمان شامل</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/improved-main.js"></script>
+    
+    <!-- Additional Styles for New Features -->
+    <style>
+        /* Loading Screen */
+        .loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-background);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            transition: opacity 0.5s ease;
+        }
+
+        .loading-content {
+            text-align: center;
+            color: var(--primary-text);
+        }
+
+        .loading-logo-img {
+            width: 100px;
+            height: 100px;
+            border-radius: var(--radius-xl);
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+
+        .loading-title {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 2rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-top: 3px solid var(--primary-red);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+
+        .loading-text {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Statistics Section */
+        .stats-section {
+            margin: 4rem 0;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-card {
+            background: var(--bg-secondary);
+            padding: 2rem;
+            border-radius: var(--radius-xl);
+            text-align: center;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform var(--transition-normal);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--primary-red);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: var(--secondary-text);
+            font-weight: 600;
+        }
+
+        .loading-screen.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+    </style>
+    <script src="js/enhanced-animations.js"></script>
+</body>
+</html>
+

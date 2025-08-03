@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG موبايل - MASTER STORE</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/game-page.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Security Post -->
+    <div class="security-post" id="securityPost">
+        <div class="security-content">
+            <div class="security-icon">🔒</div>
+            <h3>ضمان الأمان</h3>
+            <p>بوست الضمان لأول تعامل - نضمن لك الحصول على طلبك أو استرداد أموالك</p>
+            <a href="https://www.facebook.com/share/p/1CpqNnTe8L/" class="facebook-link" target="_blank">📘 رابط فيسبوك للضمان</a>
+            <button class="close-security" onclick="closeSecurityPost()">×</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="game-header">
+        <div class="container">
+            <nav class="game-nav">
+                <a href="../index.html" class="back-btn">← العودة للرئيسية</a>
+                <img src="../images/logo.png" alt="MASTER STORE Logo" class="nav-logo">
+            </nav>
+            
+            <div class="game-hero">
+                <div class="game-image-container">
+                    <img src="../images/pubg.jpg" alt="PUBG Mobile" class="hero-game-img">
+                    <div class="game-badge">☝🏻</div>
+                </div>
+                <div class="game-details">
+                    <h1 class="game-title glitch" data-text="PUBG موبايل">PUBG موبايل</h1>
+                    <p class="game-description">شدة + عروض خاصة - أفضل لعبة باتل رويال</p>
+                    <div class="game-features">
+                        <span class="feature">⚡ شحن فوري</span>
+                        <span class="feature">🔒 آمن ومضمون</span>
+                        <span class="feature">💎 أفضل الأسعار</span>
+                        <span class="feature">🎯 عروض خاصة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="game-content">
+        <div class="container">
+            <!-- UC Section -->
+            <section class="packages-section">
+                <h2 class="section-title">📦 باقات الشدة (UC)</h2>
+                <p class="section-subtitle">اختر باقة الشدة المناسبة لك</p>
+                
+                <div class="packages-grid">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">💰</div>
+                            <div class="package-amount">325 شدة</div>
+                        </div>
+                        <div class="package-price">60ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', '325 شدة', '60ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">💰</div>
+                            <div class="package-amount">660 شدة</div>
+                        </div>
+                        <div class="package-price">120ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', '660 شدة', '120ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card popular">
+                        <div class="popular-badge">الأكثر شعبية</div>
+                        <div class="package-header">
+                            <div class="package-icon">💰</div>
+                            <div class="package-amount">1800 شدة</div>
+                        </div>
+                        <div class="package-price">300ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', '1800 شدة', '300ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">💰</div>
+                            <div class="package-amount">3850 شدة</div>
+                        </div>
+                        <div class="package-price">600ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', '3850 شدة', '600ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card best-value">
+                        <div class="value-badge">أفضل قيمة</div>
+                        <div class="package-header">
+                            <div class="package-icon">💰</div>
+                            <div class="package-amount">8100 شدة</div>
+                        </div>
+                        <div class="package-price">1200ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', '8100 شدة', '1200ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Special Offers Section -->
+            <section class="packages-section">
+                <h2 class="section-title">🌟 العروض الخاصة</h2>
+                <p class="section-subtitle">عروض محدودة الوقت - لا تفوت الفرصة!</p>
+                
+                <div class="packages-grid">
+                    <div class="package-card special-offer">
+                        <div class="special-badge">عرض خاص</div>
+                        <div class="package-header">
+                            <div class="package-icon">🎁</div>
+                            <div class="package-amount">رويال باس</div>
+                        </div>
+                        <div class="package-price">180ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', 'رويال باس', '180ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card special-offer">
+                        <div class="special-badge">عرض خاص</div>
+                        <div class="package-header">
+                            <div class="package-icon">🎁</div>
+                            <div class="package-amount">رويال باس بلس</div>
+                        </div>
+                        <div class="package-price">360ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', 'رويال باس بلس', '360ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prosperity Offers Section -->
+            <section class="packages-section">
+                <h2 class="section-title">🌸 عروض الازدهار</h2>
+                <p class="section-subtitle">عروض الازدهار الحصرية</p>
+                
+                <div class="packages-grid">
+                    <div class="package-card prosperity-offer">
+                        <div class="prosperity-badge">ازدهار</div>
+                        <div class="package-header">
+                            <div class="package-icon">🌸</div>
+                            <div class="package-amount">عرض ازدهار 1</div>
+                        </div>
+                        <div class="package-price">250ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', 'عرض ازدهار 1', '250ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card prosperity-offer">
+                        <div class="prosperity-badge">ازدهار</div>
+                        <div class="package-header">
+                            <div class="package-icon">🌸</div>
+                            <div class="package-amount">عرض ازدهار 2</div>
+                        </div>
+                        <div class="package-price">500ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', 'عرض ازدهار 2', '500ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card prosperity-offer">
+                        <div class="prosperity-badge">ازدهار</div>
+                        <div class="package-header">
+                            <div class="package-icon">🌸</div>
+                            <div class="package-amount">عرض ازدهار 3</div>
+                        </div>
+                        <div class="package-price">750ج</div>
+                        <button class="buy-btn" onclick="buyPackage('PUBG موبايل', 'عرض ازدهار 3', '750ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How to Buy Section -->
+            <section class="how-to-buy">
+                <h3 class="section-title">📋 كيفية الشراء</h3>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>اختر الباقة</h4>
+                            <p>اختر باقة الشدة أو العرض المناسب لك</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>اضغط شراء</h4>
+                            <p>اضغط على زر "شراء" وسيتم توجيهك لواتساب</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>أرسل البيانات</h4>
+                            <p>أرسل Player ID الخاص بك وتفاصيل الطلب</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>استلم الشحن</h4>
+                            <p>استلم الشدة أو العرض خلال دقائق معدودة</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../images/logo.png" alt="MASTER STORE Logo" class="footer-logo">
+                    <h3 class="footer-title">MASTER STORE</h3>
+                    <p class="footer-desc">متجرك الموثوق لشحن جميع الألعاب والتطبيقات</p>
+                </div>
+
+                <div class="whatsapp-section">
+                    <h4 class="whatsapp-title">💬 جروبات واتساب للعرض والشحن</h4>
+                    <div class="whatsapp-groups">
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 1</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 2</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 3</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="copyright">© 2024 MASTER STORE - جميع الحقوق محفوظة</p>
+                    <p class="service-info">متجرك الموثوق | شحن فوري | خدمة 24/7</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    
+    <style>
+        /* Special styles for PUBG page */
+        .special-offer {
+            border: 2px solid #ff9800;
+            box-shadow: 0 0 20px rgba(255, 152, 0, 0.3);
+        }
+        
+        .special-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(45deg, #ff9800, #ff5722);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(255, 152, 0, 0.3);
+        }
+        
+        .prosperity-offer {
+            border: 2px solid #e91e63;
+            box-shadow: 0 0 20px rgba(233, 30, 99, 0.3);
+        }
+        
+        .prosperity-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(45deg, #e91e63, #9c27b0);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(233, 30, 99, 0.3);
+        }
+    </style>
+</body>
+</html>
+

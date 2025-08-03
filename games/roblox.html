@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روبلكس - MASTER STORE</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/game-page.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fixed Security Post -->
+    <div class="security-post" id="securityPost">
+        <div class="security-content">
+            <div class="security-icon">🔒</div>
+            <h3>ضمان الأمان</h3>
+            <p>بوست الضمان لأول تعامل - نضمن لك الحصول على طلبك أو استرداد أموالك</p>
+            <a href="https://www.facebook.com/share/p/1CpqNnTe8L/" class="facebook-link" target="_blank">📘 رابط فيسبوك للضمان</a>
+            <button class="close-security" onclick="closeSecurityPost()">×</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="game-header">
+        <div class="container">
+            <nav class="game-nav">
+                <a href="../index.html" class="back-btn">← العودة للرئيسية</a>
+                <img src="../images/logo.png" alt="MASTER STORE Logo" class="nav-logo">
+            </nav>
+            
+            <div class="game-hero">
+                <div class="game-image-container">
+                    <img src="../images/roblox.jpg" alt="Roblox" class="hero-game-img">
+                    <div class="game-badge">🧱</div>
+                </div>
+                <div class="game-details">
+                    <h1 class="game-title glitch" data-text="روبلكس">روبلكس</h1>
+                    <p class="game-description">روبوكس العملة - أشهر منصة ألعاب في العالم</p>
+                    <div class="game-features">
+                        <span class="feature">⚡ شحن فوري</span>
+                        <span class="feature">🔒 آمن ومضمون</span>
+                        <span class="feature">💎 أفضل الأسعار</span>
+                        <span class="feature">🧱 روبوكس أصلي</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="game-content">
+        <div class="container">
+            <section class="packages-section">
+                <h2 class="section-title">🧱 باقات الروبوكس</h2>
+                <p class="section-subtitle">اختر باقة الروبوكس المناسبة لك واستمتع بألعاب لا محدودة</p>
+                
+                <div class="packages-grid">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">80🪙</div>
+                        </div>
+                        <div class="package-price">55ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '80🪙', '55ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card popular">
+                        <div class="popular-badge">الأكثر شعبية</div>
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">400🪙</div>
+                        </div>
+                        <div class="package-price">240ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '400🪙', '240ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">800🪙</div>
+                        </div>
+                        <div class="package-price">470ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '800🪙', '470ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">1700🪙</div>
+                        </div>
+                        <div class="package-price">940ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '1700🪙', '940ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card best-value">
+                        <div class="value-badge">أفضل قيمة</div>
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">4500🪙</div>
+                        </div>
+                        <div class="package-price">2350ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '4500🪙', '2350ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card">
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">10000🪙</div>
+                        </div>
+                        <div class="package-price">4450ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '10000🪙', '4450ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+
+                    <div class="package-card mega-offer">
+                        <div class="mega-badge">عرض ضخم</div>
+                        <div class="package-header">
+                            <div class="package-icon">🪙</div>
+                            <div class="package-amount">22500🪙</div>
+                        </div>
+                        <div class="package-price">4900ج</div>
+                        <button class="buy-btn" onclick="buyPackage('روبلكس', '22500🪙', '4900ج')">
+                            شراء 💸
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Roblox Features Section -->
+            <section class="packages-section">
+                <h2 class="section-title">🌟 مميزات الروبوكس</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">👕</div>
+                        <h4>ملابس وإكسسوارات</h4>
+                        <p>اشتري ملابس رائعة وإكسسوارات لشخصيتك</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏠</div>
+                        <h4>عوالم خاصة</h4>
+                        <p>أنشئ عوالمك الخاصة واستمتع بألعاب لا محدودة</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎮</div>
+                        <h4>ألعاب حصرية</h4>
+                        <p>العب آلاف الألعاب المجانية والمدفوعة</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h4>اللعب مع الأصدقاء</h4>
+                        <p>العب مع أصدقائك من جميع أنحاء العالم</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h4>تخصيص الشخصية</h4>
+                        <p>خصص شخصيتك بآلاف الخيارات المتاحة</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <div class="feature-icon">💰</div>
+                        <h4>كسب الروبوكس</h4>
+                        <p>اكسب روبوكس إضافي من خلال إنشاء المحتوى</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Games Section -->
+            <section class="packages-section">
+                <h2 class="section-title">🔥 أشهر ألعاب روبلكس</h2>
+                <div class="games-showcase">
+                    <div class="game-showcase-card">
+                        <div class="game-showcase-icon">⚔️</div>
+                        <h4>Adopt Me!</h4>
+                        <p>اعتني بالحيوانات الأليفة وبني منزلك</p>
+                    </div>
+                    <div class="game-showcase-card">
+                        <div class="game-showcase-icon">🏃</div>
+                        <h4>Brookhaven</h4>
+                        <p>عش حياة افتراضية في مدينة بروكهافن</p>
+                    </div>
+                    <div class="game-showcase-card">
+                        <div class="game-showcase-icon">🎭</div>
+                        <h4>Murder Mystery 2</h4>
+                        <p>لعبة تحري مثيرة مع الأصدقاء</p>
+                    </div>
+                    <div class="game-showcase-card">
+                        <div class="game-showcase-icon">🏰</div>
+                        <h4>Tower of Hell</h4>
+                        <p>تسلق البرج وتحدى نفسك</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- How to Buy Section -->
+            <section class="how-to-buy">
+                <h3 class="section-title">📋 كيفية الشراء</h3>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>اختر الباقة</h4>
+                            <p>اختر باقة الروبوكس المناسبة لك من الباقات المتاحة</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>اضغط شراء</h4>
+                            <p>اضغط على زر "شراء" وسيتم توجيهك لواتساب</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>أرسل البيانات</h4>
+                            <p>أرسل اسم المستخدم في روبلكس وتفاصيل الطلب</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>استلم الروبوكس</h4>
+                            <p>استلم الروبوكس في حسابك خلال دقائق معدودة</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../images/logo.png" alt="MASTER STORE Logo" class="footer-logo">
+                    <h3 class="footer-title">MASTER STORE</h3>
+                    <p class="footer-desc">متجرك الموثوق لشحن جميع الألعاب والتطبيقات</p>
+                </div>
+
+                <div class="whatsapp-section">
+                    <h4 class="whatsapp-title">💬 جروبات واتساب للعرض والشحن</h4>
+                    <div class="whatsapp-groups">
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 1</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 2</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                        <a href="https://wa.me/201092376753?text=مرحباً،%20أرغب%20في%20الانضمام%20لجروب%20واتساب%20MASTER%20STORE" class="whatsapp-group" target="_blank">
+                            <span class="group-name">جروب واتساب 3</span>
+                            <span class="join-btn">📱 انضم للجروب</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p class="copyright">© 2024 MASTER STORE - جميع الحقوق محفوظة</p>
+                    <p class="service-info">متجرك الموثوق | شحن فوري | خدمة 24/7</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    
+    <style>
+        /* Special styles for Roblox page */
+        .mega-offer {
+            border: 2px solid #e91e63;
+            box-shadow: 0 0 30px rgba(233, 30, 99, 0.4);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .mega-offer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            animation: shine 3s infinite;
+        }
+        
+        @keyframes shine {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+        
+        .mega-badge {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(45deg, #e91e63, #9c27b0);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            box-shadow: 0 2px 10px rgba(233, 30, 99, 0.3);
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: translateX(-50%) scale(1); }
+            50% { transform: translateX(-50%) scale(1.05); }
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .feature-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            border-color: rgba(255,255,255,0.4);
+        }
+        
+        .feature-card .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        
+        .feature-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: #4ecdc4;
+        }
+        
+        .feature-card p {
+            opacity: 0.9;
+            font-size: 0.95rem;
+        }
+        
+        .games-showcase {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .game-showcase-card {
+            background: rgba(255,255,255,0.08);
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .game-showcase-card:hover {
+            background: rgba(255,255,255,0.12);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        
+        .game-showcase-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .game-showcase-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #ff6b6b;
+        }
+        
+        .game-showcase-card p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .features-grid,
+            .games-showcase {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>
+
